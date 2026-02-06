@@ -60,7 +60,7 @@ export const Footer: React.FC<{ lang: 'ar' | 'en' }> = ({ lang }) => {
         {/* Bottom */}
         <div className="pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center text-[10px] font-bold text-gray-600 uppercase tracking-[0.2em]">
            <p>© 2026 {lang === 'ar' ? 'محمد علام. جميع الحقوق محفوظة.' : 'Mohammed Allam. All Rights Reserved.'}</p>
-           <p>{lang === 'ar' ? 'تم التصميم والبناء بالذكاء الاصطناعي' : 'Designed & Built with AI'}</p>
+           <p>{lang === 'ar' ? 'تم التطوير بواسطة محمد علام' : 'Developed by Mohammed Allam'}</p>
         </div>
       </div>
     </footer>
